@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title><![CDATA[墨墨梧文-默默无闻的博客]]></title>
+    <description><![CDATA[中国古典水墨风格个人博客]]></description>
+    <link>https://www.10012049.xyz</link>
+    <atom:link href="https://www.10012049.xyz/rss.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 09 Jul 2026 00:00:00 GMT</lastBuildDate>
+    
+    <item>
+      <title><![CDATA[我的「钠」五年]]></title>
+      <description><![CDATA[五年时光，关于工作与生活的记录]]></description>
+      <link>https://www.10012049.xyz/blog/my-five-years</link>
+      <guid>https://www.10012049.xyz/blog/my-five-years</guid>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
+      <category>工作</category><category>生活</category>
+    </item>
+    <item>
+      <title><![CDATA[懒猫家族来新成员啦~~]]></title>
+      <description><![CDATA[懒猫AI算力舱携手懒猫微服新款给大佬们准备的国庆AI好礼！]]></description>
+      <link>https://www.10012049.xyz/blog/lazycat-family-new</link>
+      <guid>https://www.10012049.xyz/blog/lazycat-family-new</guid>
+      <pubDate>Fri, 19 Sep 2025 00:00:00 GMT</pubDate>
+      <category>新品</category>
+    </item>
+  </channel>
+</rss>
