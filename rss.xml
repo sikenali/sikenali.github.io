@@ -6,8 +6,16 @@
     <link>https://www.10012049.xyz</link>
     <atom:link href="https://www.10012049.xyz/rss.xml" rel="self" type="application/rss+xml"/>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 09 Jul 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     
+    <item>
+      <title><![CDATA[微服生态工具系列｜懒猫三微的诞生]]></title>
+      <description><![CDATA[懒猫生态的三款小工具——LZmail、LZeditor、LPTV 的诞生与迭代：从内部「造轮子清单」到真正跑起来的生态底座。]]></description>
+      <link>https://www.10012049.xyz/blog/lazycat-micro-tools</link>
+      <guid>https://www.10012049.xyz/blog/lazycat-micro-tools</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category>懒猫生态</category><category>Vibe Coding</category><category>工具</category>
+    </item>
     <item>
       <title><![CDATA[我的「钠」五年]]></title>
       <description><![CDATA[五年时光，关于工作与生活的记录]]></description>
